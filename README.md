@@ -1,57 +1,28 @@
 # Iridium Client
 
-A modern, high-performance client application for the Iridium network.
-
 ## Features
 
-- 🚀 Fast and efficient
-- 🔒 Secure connections
-- 📡 Reliable network communication
-- 🎨 Clean user interface
-- ⚙️ Easy configuration
+- **Minecraft Client**: This project includes a Minecraft client with support for various modules.
+
+## Modules System
+
+- The client features a modular system that allows users to add and remove modules as desired.
+
+## Build Instructions
+
+To build the project using Gradle, follow these steps:
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/grieflow/Iridium-Client.git
+   cd Iridium-Client
+   ```
+2. Build the project:
+   ```bash
+   ./gradlew build
+   ```
 
 ## Installation
 
-```bash
-# Clone the repository
-git clone https://github.com/grieflow/Iridium-Client.git
-
-# Install dependencies
-cd Iridium-Client
-npm install
-```
-
-## Usage
-
-```bash
-# Start the client
-npm start
-```
-
-## Configuration
-
-Create a `config.json` file in the root directory with your settings:
-
-```json
-{
-  "server": "your-server-url",
-  "port": 8080,
-  "debug": false
-}
-```
-
-## Documentation
-
-For detailed documentation, see [docs/](./docs) directory.
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](./LICENSE) file for details.
-
-## Support
-
-For support, please open an issue on the [GitHub repository](https://github.com/grieflow/Iridium-Client/issues).
+To install the releases:
+- Download the latest release from the [releases page](https://github.com/grieflow/Iridium-Client/releases).
+- Follow the instructions provided in the release notes.
